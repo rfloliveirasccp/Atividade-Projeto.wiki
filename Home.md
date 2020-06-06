@@ -1,6 +1,7 @@
 Welcome to the Atividade-Projeto wiki!
 
-![Test](https://pt.wikipedia.org/wiki/Vida_pessoal_de_Leonardo_da_Vinci#/media/Ficheiro:Vinci_casa_Leonardo.jpg)Grupo 12:
+![Test](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Francesco_Melzi_-_Portrait_of_Leonardo.png/1200px-Francesco_Melzi_-_Portrait_of_Leonardo.png)
+
 
 Gabriel Mendes
 
