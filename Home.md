@@ -7,10 +7,12 @@ Welcome to the Atividade-Projeto wiki!
 ![LV](C:\Users\g0032200\Documents\PUC)
 
 Grupo 12:
+
 Gabriel Mendes
 
 Jefferson Zella
 
 Paulo Penteado
+
 Rafael de Oliveira
 
