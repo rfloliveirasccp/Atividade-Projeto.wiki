@@ -2,7 +2,7 @@ Welcome to the Atividade-Projeto wiki!
 
 ![Leonardo Da Vinci](https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Francesco_Melzi_-_Portrait_of_Leonardo.png/1200px-Francesco_Melzi_-_Portrait_of_Leonardo.png)
 
-![Monalisa](https://pt.wikipedia.org/wiki/Mona_Lisa#/media/Ficheiro:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg)
+![Monalisa](https://upload.wikimedia.org/wikipedia/commons/b/b1/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF.jpg)
 
 Grupo 12:
 
