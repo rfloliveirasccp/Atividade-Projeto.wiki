@@ -1,11 +1,11 @@
 # Escolas
 
-[Renascimento](https://github.com/paulomrpenteado/ProjetoPintandoSeteIUAC/wiki/Renascimento)
+[Renascimento](https://github.com/rfloliveirasccp/Atividade-Projeto/wiki/Renascimento)
 
-[Barroco](https://github.com/paulomrpenteado/ProjetoPintandoSeteIUAC/wiki/Barroco)
+[Barroco](https://github.com/rfloliveirasccp/Atividade-Projeto/wiki/Barroco)
 
-[Simbolismo](https://github.com/paulomrpenteado/ProjetoPintandoSeteIUAC/wiki/Simbolismo)
+[Simbolismo](https://github.com/rfloliveirasccp/Atividade-Projeto/wiki/Simbolismo)
 
-[Impressionismo](https://github.com/paulomrpenteado/ProjetoPintandoSeteIUAC/wiki/Impressionismo)
+[Impressionismo](https://github.com/rfloliveirasccp/Atividade-Projeto/wiki/Impressionismo)
 
-[Modernismo](https://github.com/paulomrpenteado/ProjetoPintandoSeteIUAC/wiki/Modernismo)
+[Modernismo](https://github.com/rfloliveirasccp/Atividade-Projeto/wiki/Modernismo)
