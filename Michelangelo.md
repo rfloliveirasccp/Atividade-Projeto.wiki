@@ -14,4 +14,4 @@ Quadros:
 
 Juízo Final
 
-Localização: Capela Sistina, Vaticano
+Localização: Capela Sistina, Vaticano.
