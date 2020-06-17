@@ -1,15 +1,11 @@
-Welcome to the Atividade-Projeto wiki!
+# Escolas
 
+[Renascimento](https://github.com/paulomrpenteado/ProjetoPintandoSeteIUAC/wiki/Renascimento)
 
+[Barroco](https://github.com/paulomrpenteado/ProjetoPintandoSeteIUAC/wiki/Barroco)
 
+[Simbolismo](https://github.com/paulomrpenteado/ProjetoPintandoSeteIUAC/wiki/Simbolismo)
 
-Grupo 12:
+[Impressionismo](https://github.com/paulomrpenteado/ProjetoPintandoSeteIUAC/wiki/Impressionismo)
 
-Gabriel Mendes
-
-Jefferson Zella
-
-Paulo Penteado
-
-Rafael de Oliveira
-
+[Modernismo](https://github.com/paulomrpenteado/ProjetoPintandoSeteIUAC/wiki/Modernismo)
