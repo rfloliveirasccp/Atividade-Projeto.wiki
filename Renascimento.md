@@ -1,6 +1,6 @@
 Sandro Botticelli
 
-Fra Angelico
+### Fra Angelico - 
 
 Rafael Sanzio
 
