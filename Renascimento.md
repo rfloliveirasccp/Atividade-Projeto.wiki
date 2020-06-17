@@ -1,7 +1,7 @@
-Sandro Botticelli
-
 [Fra Angelico](https://github.com/rfloliveirasccp/Atividade-Projeto/wiki/Fra-Angelico#fra-angelico)
 
-Rafael Sanzio
+[Michelangelo]
 
-Michelangelo
+[Rafael Sanzio](https://github.com/rfloliveirasccp/Atividade-Projeto/wiki/Rafael-Sanzio)
+
+[Sandro Botticelli]
