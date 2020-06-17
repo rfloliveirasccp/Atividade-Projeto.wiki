@@ -1,6 +1,6 @@
 [Fra Angelico](https://github.com/rfloliveirasccp/Atividade-Projeto/wiki/Fra-Angelico#fra-angelico)
 
-[Michelangelo]
+[Michelangelo](https://github.com/rfloliveirasccp/Atividade-Projeto/wiki/Michelangelo)
 
 [Rafael Sanzio](https://github.com/rfloliveirasccp/Atividade-Projeto/wiki/Rafael-Sanzio)
 
