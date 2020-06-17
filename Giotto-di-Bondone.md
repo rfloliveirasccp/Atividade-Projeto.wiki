@@ -9,7 +9,7 @@ Ano de falecimento: 1337
 
 Quadros:
 
-![Ognissanti Madonna](https://upload.wikimedia.org/wikipedia/commons/6/6b/GiottoMadonna.jpg)
+![Ognissanti Madonna](https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Giotto%2C_1267_Around-1337_-_Maest%C3%A0_-_Google_Art_Project.jpg/200px-Giotto%2C_1267_Around-1337_-_Maest%C3%A0_-_Google_Art_Project.jpg)
 
 Ognissanti Madonna
 
