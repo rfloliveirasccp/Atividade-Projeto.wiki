@@ -1,4 +1,4 @@
-# Barroco
+# Escola: Barroco
 
 Artistas:
 
