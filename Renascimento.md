@@ -4,4 +4,4 @@
 
 [Rafael Sanzio](https://github.com/rfloliveirasccp/Atividade-Projeto/wiki/Rafael-Sanzio)
 
-[Sandro Botticelli]
+[Sandro Botticelli](https://github.com/rfloliveirasccp/Atividade-Projeto/wiki/Sandro-Botticelli)
