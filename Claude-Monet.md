@@ -4,9 +4,9 @@ Impressionismo
 
 ![Claude Monet](https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Claude_Monet_1899_Nadar.jpg/369px-Claude_Monet_1899_Nadar.jpg)
 
-Nascimento: 14 de novembro de 1840 
+Ano de nascimento: 1840 
 
-Falecimento: 5 de dezembro de 1926
+Ano de falecimento: 1926
 
 Quadros:
 
