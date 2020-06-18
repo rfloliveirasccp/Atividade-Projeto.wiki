@@ -6,4 +6,4 @@
 
 [Sandro Botticelli](https://github.com/rfloliveirasccp/Atividade-Projeto/wiki/Sandro-Botticelli)
 
-[Giotto di Bondone](https://github.com/rfloliveirasccp/Atividade-Projeto.wiki.git)
+[Giotto di Bondone](https://github.com/rfloliveirasccp/Atividade-Projeto/wiki/Giotto-di-Bondone)
