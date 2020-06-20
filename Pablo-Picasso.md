@@ -11,6 +11,6 @@ Quadros:
 
 ![O sonho](https://http2.mlstatic.com/quadro-o-sonho-1932-de-pablo-picasso-gatinha-D_NQ_NP_888323-MLB32930995695_112019-F.jpg)
 
-O sonho
+Nome: O sonho
 
 Localização: Coleção privada de Steven A. Cohen
