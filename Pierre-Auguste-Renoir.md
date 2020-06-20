@@ -12,6 +12,6 @@ Quadros:
 
 ![Lise com Sombrinha](https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Renoir_Lise_With_Umbrella.jpg/300px-Renoir_Lise_With_Umbrella.jpg)
 
-Lise com Sombrinha
+Nome: Lise com Sombrinha
 
 Localização: Museu Folkwang, Essen
