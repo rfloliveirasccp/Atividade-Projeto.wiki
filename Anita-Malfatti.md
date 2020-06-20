@@ -10,6 +10,6 @@ Quadros:
 
 ![O homem amarelo](https://d3swacfcujrr1g.cloudfront.net/img/uploads/2000/01/006406001013.jpg)
 
-O homem amarelo
+Nome: O homem amarelo
 
 Localização: Coleção Mário de Andrade, Instituto de Estudos Brasileiros da USP-SP
