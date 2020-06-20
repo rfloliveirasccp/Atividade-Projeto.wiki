@@ -12,6 +12,6 @@ Quadros:
 
 ![SantíssimaTrindade](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Rafael_-_Bandeira_processional.jpg/400px-Rafael_-_Bandeira_processional.jpg)
 
-Santíssima Trindade
+Nome: Santíssima Trindade
 
 Pinacoteca Comunale Città di Castello
