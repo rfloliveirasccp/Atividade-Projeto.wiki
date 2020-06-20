@@ -1,4 +1,5 @@
 # Escola: Simbolismo
 
-[Salvador Dali](https://github.com/rfloliveirasccp/Atividade-Projeto/wiki/Viktor-Vasnetsov)
+[Salvador Dali](https://github.com/rfloliveirasccp/Atividade-Projeto/wiki/Salvador-Dali)
+
 Joan Miró
