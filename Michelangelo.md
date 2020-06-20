@@ -12,6 +12,6 @@ Quadros:
 
 ![Juízo Final](https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Last_Judgement_%28Michelangelo%29.jpg/400px-Last_Judgement_%28Michelangelo%29.jpg)
 
-Juízo Final
+Nome: Juízo Final
 
 Localização: Capela Sistina, Vaticano.
