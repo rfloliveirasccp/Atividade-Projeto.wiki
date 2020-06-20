@@ -8,4 +8,4 @@
 
 [Renascimento](https://github.com/rfloliveirasccp/Atividade-Projeto/wiki/Renascimento)
 
-[Simbolismo](https://github.com/rfloliveirasccp/Atividade-Projeto/wiki/Simbolismo)
+[Surrealismo](https://github.com/rfloliveirasccp/Atividade-Projeto/wiki/Surrealismo)
