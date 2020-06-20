@@ -11,6 +11,6 @@ Quadros:
 
 ![As duas Fridas](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Las_Dos_Fridas.jpg/200px-Las_Dos_Fridas.jpg)
 
-As duas Fridas
+Nome: As duas Fridas
 
 Localização: Museo de Arte Moderno de México, México.
